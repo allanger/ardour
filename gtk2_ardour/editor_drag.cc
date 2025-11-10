@@ -5363,7 +5363,7 @@ TimeFXDrag::motion (GdkEvent* event, bool)
 	int       layer  = tv.first->layer_display () == Overlaid ? 0 : tv.second;
 	int       layers = tv.first->layer_display () == Overlaid ? 1 : cv->layers ();
 	timepos_t pf (editing_context.canvas_event_time (event) + snap_delta (event->button.state));
-
+  printf("I'm heeeer, kakakakakak)
 	editing_context.snap_to_with_modifier (pf, event);
 	pf.shift_earlier (snap_delta (event->button.state));
 
